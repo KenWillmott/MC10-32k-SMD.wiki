@@ -4,6 +4,8 @@ Welcome to the MC10-32k-SMD wiki!
 Details of the operation and installation of the memory upgrade are here. The project is very new, so mainly the installation details will be here for now.
 
 The PCB design files are in the repository, so it's assumed that you have already used them to build a complete PCB, or else obtained one fully built from somewhere. So the following steps are for installing the board in the MC-10. Some steps, like removing the shields are not covered, but are described with other memory expansion devices documentation.
+
+Also, only the minimal installation will be described first, with no VDG page selection and no battery backup.
 ## Steps
 ### Preparation
 First, disassemble the case and save the screws. Disconnect the keyboard cables and remove the top, then remove the main PCB from the bottom case by removing the retaining screws. Using a hobby knife or fine screwdriver blade, carefully remove the small clips that hold the bottom shield to the PCB. Remove the shield. Now, using solder removal tools, disengage and remove the top shield.
