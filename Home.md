@@ -10,7 +10,17 @@ Also, only the minimal installation will be described first, with no VDG page se
 ### Preparation
 First, disassemble the case and save the screws. Disconnect the keyboard cables and remove the top, then remove the main PCB from the bottom case by removing the retaining screws. Using a hobby knife or fine screwdriver blade, carefully remove the small clips that hold the bottom shield to the PCB. Remove the shield. Now, using solder removal tools, disengage and remove the top shield.
 
-You will see a piggyback IC and some wires. Remove this IC and all the wires. Be careful not to damage the IC that it is mounted on.
+You will see a piggyback IC U20 and some wires. Remove this IC and all the wires. Be careful not to damage the IC that it is mounted on.
 
-With a heat gun and/or desoldering tools, remove RAM IC's U9 and U10, also nearby capacitors C4 and C5. Clean out the two outer rows of RAM mounting holes and place the expansion PCB on headers that connect both rows to the main board.
+With a heat gun and/or desoldering tools, remove RAM IC's U9 and U10, also nearby capacitors C24 and C25. Clean out the two outer rows of RAM mounting holes and place the expansion PCB on headers that connect both rows to the main board.
+### Jumpers
+Install the seven wire jumpers that connect to vias or IC pins in various places on the board:
+
+Jump J1-U4 to U4 pin 13 ; 160mm
+Jump J1-A15 to U2 pin 22 ; 110mm
+Jump J1-A14 to via adjacent U1 pin 23 ; 110mm
+Jump J1-A13 to via adjacent U11 pin 10 ; 60mm
+Jump J1-A12 to via adjacent U12 pin 14 ; 45mm
+Jump J1-MS to U11 pin 12 ; 50mm
+Jump J1-MS to U11 pin 21 ; 50mm
 
