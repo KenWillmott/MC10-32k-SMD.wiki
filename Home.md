@@ -16,11 +16,11 @@ With a heat gun and/or desoldering tools, remove RAM IC's U9 and U10, also nearb
 ### Jumpers
 Install the seven wire jumpers that connect to vias or IC pins in various places on the board:
 
-Jump J1-U4 to U4 pin 13 ; 160mm
-Jump J1-A15 to U2 pin 22 ; 110mm
-Jump J1-A14 to via adjacent U1 pin 23 ; 110mm
-Jump J1-A13 to via adjacent U11 pin 10 ; 60mm
-Jump J1-A12 to via adjacent U12 pin 14 ; 45mm
-Jump J1-MS to U11 pin 12 ; 50mm
-Jump J1-MS to U11 pin 21 ; 50mm
+* Jump J1-U4 to U4 pin 13 ; 160mm
+* Jump J1-A15 to U2 pin 22 ; 110mm
+* Jump J1-A14 to via adjacent U1 pin 23 ; 110mm
+* Jump J1-A13 to via adjacent U11 pin 10 ; 60mm
+* Jump J1-A12 to via adjacent U12 pin 14 ; 45mm
+* Jump J1-MS to U11 pin 12 ; 50mm
+* Jump J1-MS to U11 pin 21 ; 50mm
 
