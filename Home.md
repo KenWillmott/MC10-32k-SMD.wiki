@@ -18,7 +18,7 @@ With a heat gun and/or desoldering tools, remove RAM IC's U9 and U10, also nearb
 ### U4 Modifications
 * Cut the trace that carries A14 from U1p23 to U4p13
 * Jumper U4p2 to U4p14
-<img width="1113" height="1010" alt="image" src="https://github.com/user-attachments/assets/0239c546-bcd9-4025-b3a4-779d3ce49f5b" />
+<img width="1113" height="700" alt="image" src="https://github.com/user-attachments/assets/0239c546-bcd9-4025-b3a4-779d3ce49f5b" />
 
 ### Jumpers
 Install the seven wire jumpers that connect to vias or IC pins in various places on the board:
