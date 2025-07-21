@@ -23,6 +23,6 @@ Install the seven wire jumpers that connect to vias or IC pins in various places
 * Jump J1-A12 to via adjacent U12 pin 14 ; 45mm
 * Jump J1-MS to U11 pin 12 ; 50mm
 * Jump J1-MS to U11 pin 21 ; 50mm
-<img width="950" height="952" alt="image" src="https://github.com/user-attachments/assets/b879b363-de4e-450d-97bd-3fae9a8f7eef" />
+<img width="950" height="652" alt="image" src="https://github.com/user-attachments/assets/b879b363-de4e-450d-97bd-3fae9a8f7eef" />
 
 
