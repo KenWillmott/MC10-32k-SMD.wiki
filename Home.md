@@ -12,7 +12,9 @@ First, disassemble the case and save the screws. Disconnect the keyboard cables 
 
 You will see a piggyback IC U20 and some wires. Remove this IC and all the wires. Be careful not to damage the IC that it is mounted on.
 
-With a heat gun and/or desoldering tools, remove RAM IC's U9 and U10, also nearby capacitors C24 and C25. Clean out the two outer rows of RAM mounting holes and place the expansion PCB on headers that connect both rows to the main board.
+With a heat gun and/or desoldering tools, remove RAM IC's U9 and U10, also nearby capacitors C24 and C25. Clean out the two outer rows of RAM mounting holes and place the expansion PCB on headers that connect both rows to the main board. It will look like this:
+![IMG_20250707_163815706](https://github.com/user-attachments/assets/56464969-6741-45d9-ba6b-0743d32083fc)
+
 ### Jumpers
 Install the seven wire jumpers that connect to vias or IC pins in various places on the board:
 
