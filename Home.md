@@ -36,3 +36,4 @@ Install the seven wire jumpers that connect to vias or IC pins in various places
 Your board may look somewhat like this:
 <img width="1766" height="722" alt="image" src="https://github.com/user-attachments/assets/b29a43d8-146e-48ab-8312-34d0053a3c11" />
 
+After completing these steps, the unit should work normally and report almost 16k of available memory in BASIC. Replace the bottom shield and re-insert the retainer clips that you removed. Do not replace the top shield unless you have taken special measures to reduce the PCB mounting height. You may want to replace it for the extra support that it gives the keyboard assembly. In that case, save yourself a lot of trouble and use only a minimum of solder on the tabs and do not twist them. Then you can remove it easily if necessary at a future date.
